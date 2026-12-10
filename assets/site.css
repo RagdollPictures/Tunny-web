@@ -13,8 +13,6 @@ h1{font-size:clamp(2rem,6vw,3.2rem);letter-spacing:-.04em;margin:1.4rem 0}
 h2{font-size:1.5rem;margin-top:2.5rem}
 h3{font-size:1.1rem}
 .lead{font-size:1.2rem;max-width:40rem}
-.draft{font-size:.82rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
-section[lang=en]{border-top:1px solid var(--line);margin-top:3rem}
 footer{padding:1.5rem;text-align:center;border-top:1px solid var(--line);font-size:.85rem}
 .skip{position:absolute;left:1rem;top:-6rem}.skip:focus{top:1rem;background:var(--paper);padding:.5rem}
 video{max-width:100%;height:auto}
