@@ -1,0 +1,6 @@
+# Tunny-web development instructions
+
+- Keep the static Swedish site and existing shared design; no framework, backend or unnecessary dependencies. Use relative links and preserve accessible navigation, page-current markers and noindex unless explicitly requested otherwise.
+- Owner decision 2026-12-30: maintain the public Uppdateringar history in `updates/index.html`. Use the actual user-facing release date (Stockholm), newest first, a short Swedish title and plain-language description. Dates suffice; no version numbers or mandatory category labels. The initial entry is dated 2026-12-26 as directed by the owner.
+- Add an entry for each released user-visible feature, improvement or meaningful fix across Tunny, Tunny-app and the website. Do not list internal-only changes, commits, dependency maintenance, private data, experimental work or features not yet released. Group closely related changes; avoid duplicates and unsupported claims. A merge alone is not proof of rollout; verify the relevant release or report publication pending.
+- Use semantic article, time (ISO date in datetime) and h2 elements, latest first. Keep navigation consistent on every page. Review changes and verify relative links, default-branch content and GitHub Pages publication as far as available; report unverified deployment.

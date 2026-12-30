@@ -5,6 +5,7 @@ Repository för Tunnys statiska webbplats. Inga ramverk, JavaScript-beroenden el
 ## Struktur
 
 - `index.html`: presentation av Tunny.
+- `updates/index.html`: publik uppdateringshistorik, senaste datum först. Lägg till användarvänliga poster enligt AGENTS.md.
 - `privacy/index.html`: integritetspolicy på svenska.
 - `terms/index.html`: användarvillkor på svenska.
 - `demo/index.html`: egenhostad demonstrationsfilm.
